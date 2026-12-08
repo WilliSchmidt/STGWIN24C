@@ -3,12 +3,12 @@ email = input("Enter your Email: ")
 print("Du hast eingegeben: " + email)
 
 if email == "willi@dhbw.de":
-    # Wahr-Bock
+    # Wahr-Block
     print("Willi eingeloggt")
 elif email == "paul@dhbw.de":
-    # Elif-BLock
+    # Elif-Block
     print("Paul ist eingeloggt")
 else:
-    #Flasch-Block
+    #Falsch-Block
     print("Email falsch")
 
